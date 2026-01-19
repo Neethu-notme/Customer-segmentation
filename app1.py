@@ -49,7 +49,7 @@ if uploaded_file is not None:
     # -------------------------------
     # Choose Number of Clusters
     # -------------------------------
-    k = st.slider("Select Number of Clusters (K)", min_value=2, max_value=10, value=4)
+    k = 2
 
     # -------------------------------
     # KMeans Model
