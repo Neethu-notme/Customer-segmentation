@@ -1,7 +1,6 @@
 import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
-
 from sklearn.preprocessing import StandardScaler
 from sklearn.decomposition import PCA
 from sklearn.cluster import KMeans
@@ -40,7 +39,7 @@ if uploaded_file is not None:
     # -------------------------------
     # PCA (90% Variance)
     # -------------------------------
-    pca = PCA(n_components=0.90)
+    pca = PCA(n_components=2)
     pca_data = pca.fit_transform(scaled_data)
 
     st.write(f"🔹 PCA reduced dimensions to **{pca.n_components_} components**")
